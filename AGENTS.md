@@ -19,3 +19,8 @@ Use static analysis and isolated disposable fixtures. Record any network or priv
 
 ## Completion receipt
 Report baseline/commit SHA, source provenance, changed paths, static/tests, security findings and next gate.
+
+## Organization-wide project navigation
+
+For cross-project context, read the [HooshDigital Portfolio Catalog](https://github.com/hooshedigital/hoosh-project-catalog), especially its [machine-readable project registry](https://github.com/hooshedigital/hoosh-project-catalog/blob/main/catalog/projects.json) and [agent onboarding contract](https://github.com/hooshedigital/hoosh-project-catalog/blob/main/docs/AGENT_ONBOARDING.md). Use the exact project ID and repository mapping. This repository's local `AGENTS.md` remains authoritative for its specific technical and security boundaries.
+
